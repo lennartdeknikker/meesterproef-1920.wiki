@@ -1,3 +1,5 @@
+Deze wiki bevat de productbiografie voor het project [FoxFit](https://github.com/kylebot0/foxfit) waar ik samen met [Kyle Bot](https://github.com/kylebot0) en [Giovanni Kaaijk](https://github.com/GiovanniKaaijk) gedurende een periode van 4 weken aan heb gewerkt.
+
 # Inhoud
 
 - [Debriefing FoxFit](https://github.com/lennartdeknikker/meesterproef-1920/wiki/Debriefing-FoxFit)
