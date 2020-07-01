@@ -13,4 +13,4 @@ Deze wiki bevat de productbiografie voor het project [FoxFit](https://github.com
 - Schetsen
   - [Schetsen week 1](https://github.com/lennartdeknikker/meesterproef-1920/wiki/Schetsen-week-1)
   - [Schetsen week 2](https://github.com/lennartdeknikker/meesterproef-1920/wiki/Schetsen-week-2)
-- Reflectie
+- [Reflectie](https://github.com/lennartdeknikker/meesterproef-1920/wiki/Reflectie)
