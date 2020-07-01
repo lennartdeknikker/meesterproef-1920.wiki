@@ -8,7 +8,7 @@ Het was ook erg leerzaam om volledig zelfstandig contact met de opdrachtgever te
 
 Bij het ontwerpen van de grafieken waren wij redelijk beperkt in opties, omdat veel van wat wij bedachten volgens de opdrachtgever al snel te ingewikkeld werd voor de zorgverleners. Het was lastig om dan te bepalen of het nodig was de opdrachtgever te proberen te overtuigen andere keuzes te maken of ons daarbij neer te leggen en te ontwerpen naar wat de opdrachtgever het liefst ziet. Dat was vooral lastig omdat wij niet konden testen met de eindgebruikers en Annette al een duidelijk beeld had van wat zij wilde. Wij hebben daarom uiteindelijk de keuze gemaakt voornamelijk staafdiagrammen te ontwerpen en meer de nadruk te leggen op de interactiemogelijkheden, zodat deze vorm goed gebruikt kon worden om data van verschillende weken te vergelijken.
 
-## Vak criteria
+## Welke vakken zijn aan bod gekomen?
 ### WAFS
 #### Criteria
 - De code bevat geen syntaxfouten en is netjes opgemaakt
